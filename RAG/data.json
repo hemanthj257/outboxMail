@@ -1,0 +1,366 @@
+[
+  {
+    "email": "Subject: Introduction: InnovateAI - Revolutionizing Customer Support\n\nHi team at Outbox.vc,\n\nMy name is Jane Doe, and I'm the founder of InnovateAI. We're building a platform that uses generative AI to automate 80% of customer support queries, and we've just crossed $15k MRR with a 20% month-over-month growth. I was impressed by your investment in ConnectSphere and see a lot of alignment. Our pitch deck is attached. Are you available for a brief chat next week?",
+    "reply": "Hi Jane,\n\nThanks for reaching out and for the kind words about ConnectSphere. The progress at InnovateAI sounds impressive. I've received your deck and will review it with our team. We'll be in touch within the next week if we see a potential fit. \n\nBest,\nThe Outbox.vc Team"
+  },
+  {
+    "email": "Subject: Following up on InnovateAI\n\nHi there,\n\nJust wanted to quickly follow up on my previous email. Any chance you've had a moment to look at our deck?\n\nThanks,\nJane",
+    "reply": "Hi Jane,\n\nThanks for the follow-up. We've reviewed your deck, and while the technology is interesting, it's a bit too early for our current fund's thesis. We typically invest in companies with a bit more market traction. Please keep us in the loop on your progress, and we'd be happy to reconnect for a future round. Wishing you the best of luck."
+  },
+  {
+    "email": "Subject: Referral from John Smith: Pitch for HealthTrack\n\nHi Outbox.vc team,\n\nJohn Smith from your portfolio company, DataFlow, suggested I reach out. I'm the co-founder of HealthTrack, a wearable that predicts cardiac events. We have a working prototype and are starting clinical trials. Would you be open to a 15-minute call to discuss?\n\nBest,\nAlex",
+    "reply": "Hi Alex,\n\nThanks for getting in touch, and thanks to John for the introduction. HealthTrack sounds fascinating. We'd be happy to learn more. Please use this link to book a 30-minute slot with our analyst, David: https://cal.com/outbox-vc/david\n\nLooking forward to it."
+  },
+  {
+    "email": "Subject: Quick Question about your Investment Thesis\n\nHello,\n\nI'm building a D2C company in the sustainable packaging space. I noticed your portfolio is heavily focused on B2B SaaS. Do you ever consider investments outside of that area?\n\nRegards,\nSarah",
+    "reply": "Hi Sarah,\n\nThanks for your question. While our primary focus is indeed B2B SaaS, we are opportunistic and always open to exceptional founders building transformative companies in any sector. Feel free to send over your deck, and we'll gladly take a look."
+  },
+  {
+    "email": "Subject: Fwd: Our Seed Round is Oversubscribed\n\nHi team,\n\nFollowing up on our conversation last month. We've made significant progress and our seed round is now oversubscribed. We have a small allocation left and would love for Outbox.vc to be a part of it. Are you available for a call tomorrow to discuss?\n\nBest,\nMike",
+    "reply": "Hi Mike,\n\nThanks for the update, and congratulations on the momentum. We appreciate you keeping us in mind. We'd like to make a quick decision. Can you send over the final terms and any updated traction data? We'll review internally today."
+  },
+  {
+    "email": "Subject: Can we get your feedback?\n\nHi Outbox,\n\nWe're not raising right now, but we're huge admirers of your work in the fintech space. We're building a new personal finance app and would be grateful for 20 minutes of your time to get your expert feedback on our product strategy.\n\nThanks,\nEmily",
+    "reply": "Hi Emily,\n\nWe appreciate you reaching out. Unfortunately, due to the high volume of requests, we can't offer feedback to companies we're not actively considering for investment. We recommend connecting with mentors on platforms like SCORE or local startup incubators. Best of luck with your app."
+  },
+  {
+    "email": "Subject: Meeting Request: Project Phoenix\n\nTo the partners at Outbox.vc,\n\nWe are a stealth startup, Project Phoenix, operating in the national security space. We are unable to share a deck via email but would like to request an in-person meeting to demonstrate our technology. Our team consists of former lead engineers from Palantir and Google.\n\nSincerely,\nRobert",
+    "reply": "Hi Robert,\n\nThank you for your interest. We understand the sensitive nature of your work. Could you please provide a one-page, non-confidential executive summary outlining the problem you're solving and the backgrounds of the core team? This will help us determine the right next steps."
+  },
+  {
+    "email": "Subject: Re: Your meeting with InnovateAI\n\nHi David,\n\nThanks for the great conversation earlier today. As promised, here is the link to our financial model and the customer references you requested. Please let me know if you need anything else from my end.\n\nBest,\nJane",
+    "reply": "Hi Jane,\n\nIt was a pleasure speaking with you too. Thanks for sending this over so promptly. We will review the materials and be in touch regarding the next steps by the end of the week."
+  },
+  {
+    "email": "Subject: Passing on InnovateAI\n\nHi Jane,\n\nThank you again for your time and for walking us through your business. After an internal discussion with our investment committee, we've decided to pass on this opportunity. The market is quite competitive, and we had some reservations about the go-to-market strategy. This was a difficult decision, as we were very impressed by you and the team. We wish you the best and will be cheering for your success from the sidelines.",
+    "reply": "Hi David,\n\nI appreciate you letting me know and for the transparent feedback. While I'm disappointed, I understand your position. Thanks again for your time and consideration. I'll be sure to keep you updated on our progress.\n\nBest,\nJane"
+  },
+  {
+    "email": "Subject: We'd like to move forward!\n\nHi Jane,\n\nThe team was incredibly impressed with your final presentation. We've completed our diligence and would like to formally move forward with an investment in InnovateAI. I'm attaching our standard term sheet for your review. Let's schedule a call to walk through it.\n\nCongratulations,\nDavid",
+    "reply": "Hi David,\n\nThis is fantastic news! The entire team is thrilled at the prospect of partnering with Outbox.vc. I've received the term sheet and will review it with our counsel. You can book a time to walk through it here: https://cal.com/jane-doe/termsheet-review. I'm also free tomorrow afternoon or anytime Friday.\n\nBest,\nJane"
+  },
+  {
+    "email": "Subject: Monthly Update Request: ConnectSphere\n\nHi John,\n\nHope you're having a productive month. Could you please send over your monthly update for ConnectSphere? We're particularly interested in the latest sales pipeline and product roadmap adjustments.\n\nThanks,\nPartner at Outbox.vc",
+    "reply": "Hi [Partner Name],\n\nOf course. We've just finalized our numbers. The update has been uploaded to our shared folder. The key highlight is a new enterprise client we just closed. Let me know if you'd like to discuss it on a call.\n\nBest,\nJohn"
+  },
+  {
+    "email": "Subject: Introduction Request\n\nHi [Partner Name],\n\nWe're trying to hire a VP of Engineering and are struggling to find qualified candidates. I saw on LinkedIn that you're connected with Maria Rodriguez, who seems like a perfect fit. Would you be open to making a warm introduction for us?\n\nThanks,\nJohn (ConnectSphere)",
+    "reply": "Hi John,\n\nHappy to help. Maria is fantastic. Let me check with her first to see if she's open to a conversation. If she is, I'll make the introduction via email. Stand by."
+  },
+  {
+    "email": "Subject: Urgent: We lost a major client\n\nHi team,\n\nWe need to talk. Our largest client, representing 30% of our revenue, just churned. They were acquired and the new parent company is terminating all contracts. This will significantly impact our runway.\n\nJohn",
+    "reply": "Hi John,\n\nThanks for letting us know immediately. This is tough news, but we'll figure it out together. Let's get on a call with your co-founders first thing tomorrow morning to discuss a plan. Please send an invite for 9 AM. We're here to help."
+  },
+  {
+    "email": "Subject: Press Inquiry: Outbox.vc\n\nHello,\n\nI'm a reporter with TechCrunch writing a story on the future of AI investing. I would love to get a quote from one of your partners. Are any of them available for a brief 15-minute interview this week?\n\nThanks,\nReporter",
+    "reply": "Hi [Reporter Name],\n\nThanks for thinking of us. We'd be happy to participate. Our managing partner, [Partner Name], is available to speak on this topic. Please connect with our Head of Communications, [Comms Person], at [email] to coordinate scheduling."
+  },
+  {
+    "email": "Subject: Job Application: Analyst at Outbox.vc\n\nDear Hiring Manager,\n\nI am writing to express my keen interest in the Analyst position at Outbox.vc, which I saw advertised on LinkedIn. With my background in finance and a deep passion for technology startups, I am confident I would be a valuable asset to your team. My resume is attached for your review.\n\nSincerely,\nAmbitious Grad",
+    "reply": "Dear [Applicant Name],\n\nThank you for your interest in joining the Outbox.vc team. We have received your application and will review it shortly. Due to the high volume of applications, we are only able to respond to candidates who are selected for an interview. We appreciate your understanding."
+  },
+  {
+    "email": "Subject: Pitch Deck - GameChanger Inc.\n\nhey, check out my deck. we're the uber for dog walkers. gonna be huge. r u in?",
+    "reply": "Thank you for sending your pitch deck. We will review it and get back to you if we feel there is a good fit with our investment strategy."
+  },
+  {
+    "email": "Subject: Request for Capital Call Information\n\nDear Outbox.vc team,\n\nCould you please provide the details for the upcoming capital call for Fund III? I need the exact amount and wiring instructions.\n\nBest regards,\nLimited Partner",
+    "reply": "Dear [LP Name],\n\nOf course. The capital call notice was sent out last Tuesday. I have re-attached it to this email for your convenience. It contains the amount, due date, and all necessary wiring instructions. Please let us know if you have any other questions."
+  },
+  {
+    "email": "Subject: Congratulations on the new fund!\n\nHi team,\n\nJust saw the news about you closing your new $100M fund. Huge congratulations! Well deserved.\n\nBest,\nA fellow VC",
+    "reply": "Thanks so much, [Name]! We really appreciate the kind words. Exciting times ahead. Let's catch up soon."
+  },
+  {
+    "email": "Subject: Our quarterly LP update\n\nDear Limited Partners,\n\nPlease find attached our Q3 update for Outbox.vc Fund II. This report includes performance data, a summary of new and follow-on investments, and detailed updates from our portfolio companies. We will be hosting a webinar to discuss the results next month.\n\nSincerely,\nThe Outbox.vc Team",
+    "reply": "Team,\n\nThanks for the comprehensive update. The progress in the portfolio looks strong. Looking forward to the webinar.\n\nBest,\n[LP Name]"
+  },
+  {
+    "email": "Subject: Rescheduling our meeting\n\nHi David,\n\nI'm so sorry, but something urgent has come up and I need to reschedule our call for this afternoon. Would it be possible to move it to sometime next week?\n\nMy apologies,\nJane",
+    "reply": "Hi Jane,\n\nNo problem at all, these things happen. My calendar is up to date. Please feel free to book a new time that works for you using the same link: https://cal.com/outbox-vc/david\n\nBest,\nDavid"
+  },
+  {
+    "email": "Subject: Idea: B2B marketplace for industrial parts\n\nHi, I have an idea for a B2B marketplace for industrial parts. I have no team and no product yet, but the market is huge. Are you interested in funding ideas?",
+    "reply": "Thanks for reaching out. As a venture capital firm, we invest in companies rather than just ideas. We typically look for a strong founding team, a clear product vision, and some initial validation or traction. We encourage you to develop the concept further and would be happy to take a look once you've made some progress."
+  },
+  {
+    "email": "Subject: Following up from the conference\n\nHi [Partner Name],\n\nWe met briefly at the SaaS Summit last week. I'm the founder of MetricsFlow, the analytics platform we discussed. As promised, here's a bit more information and a link to a short demo. Would love to continue the conversation.\n\nThanks,\nTom",
+    "reply": "Hi Tom,\n\nGreat to hear from you, and thanks for following up. I remember our conversation. The demo looks great. I've forwarded your details to our team for a deeper dive. You can expect to hear from us within a week or so."
+  },
+  {
+    "email": "Subject: Can I sign an NDA?\n\nBefore I send my pitch deck, I need you to sign our mutual Non-Disclosure Agreement. Please find it attached. Let me know once you've signed it, and I will forward our materials.",
+    "reply": "Thanks for your email. As a general policy, we don't sign NDAs at this early stage. We review hundreds of proposals, and many of them have overlapping ideas. Signing NDAs would create significant legal and operational burdens. We assure you that we treat all information with the utmost confidentiality. We're happy to review any non-confidential materials you're comfortable sharing."
+  },
+  {
+    "email": "Subject: Update: We've hit $1M ARR!\n\nHi Outbox team,\n\nJust wanted to share some exciting news. InnovateAI just crossed the $1M ARR milestone! We weren't planning on raising for another 6 months, but with this momentum, we're considering a Series A. Wanted to give you a heads-up since you were one of the first firms we spoke to.\n\nBest,\nJane",
+    "reply": "Hi Jane,\n\nThat is incredible news! A huge congratulations to you and the team on hitting this milestone. We'd love to reconnect and learn more about your plans for the Series A. Feel free to book a time on my calendar: https://cal.com/outbox-vc/partner-chat\n\nBest,\nDavid"
+  },
+  {
+    "email": "Subject: Question about term sheet - exclusivity clause\n\nHi David,\n\nOur lawyer is reviewing the term sheet and had a question about the 60-day no-shop/exclusivity clause. This seems longer than the standard 30-45 days. Is this negotiable?\n\nThanks,\nJane",
+    "reply": "Hi Jane,\n\nThanks for the question. That's a standard clause for us to ensure we can complete our final diligence without distractions. However, we're open to a discussion. Let's address this and any other points on our call tomorrow."
+  },
+  {
+    "email": "Subject: Invitation to join our advisory board\n\nHi [Partner Name],\n\nGiven your deep expertise in enterprise sales, we would be honored if you would consider joining the advisory board for our startup, SalesPro. We believe your guidance would be invaluable as we scale.\n\nBest,\nFounder",
+    "reply": "Hi [Founder Name],\n\nThank you for the kind offer. I'm honored you thought of me. My primary focus is supporting our existing portfolio companies, so I'm not taking on any new advisory roles at this time. I'm still happy to be a resource for you informally as you continue to build SalesPro."
+  },
+  {
+    "email": "Subject: Our competitor just raised $50M\n\nTeam,\n\nI'm sure you saw the news that our main competitor, RivalCorp, just raised a massive $50M round from a top-tier firm. This is concerning. We need to discuss our strategy.\n\nThanks,\nPortfolio CEO",
+    "reply": "Thanks for flagging this. We saw the news. Don't panic. This is validation that the market is large and valuable. Let's schedule a strategy session for early next week to discuss how we can leverage our unique strengths and accelerate our roadmap. We're in this with you."
+  },
+  {
+    "email": "Subject: Speaker invitation: Outbox.vc Annual Summit\n\nHi [Portfolio CEO],\n\nWe would be delighted if you would be a keynote speaker at our upcoming Annual Summit for portfolio founders. Your story of scaling from 0 to 100 employees is incredibly inspiring. Please let me know if you might be interested.\n\nBest,\nOutbox Events Team",
+    "reply": "Hi [Events Team Person],\n\nI'm honored to be asked. I would love to speak at the summit. Please send over the details regarding the date, time, and topic, and we can get it on the calendar. Looking forward to it."
+  },
+  {
+    "email": "Subject: Can you help us with our pricing strategy?\n\nHi team,\n\nWe're struggling to land on the right pricing model for our new enterprise tier. We feel like we're leaving money on the table. Do you have any resources or experts you could connect us with?\n\nThanks,\nPortfolio Founder",
+    "reply": "This is a common challenge. We have an in-house expert who has helped several of our companies with this exact problem. I've CC'd her on this email. [Expert Name], could you please connect with [Founder Name] to set up a workshop?"
+  },
+  {
+    "email": "Subject: Bad press\n\nHi,\n\nA disgruntled former employee just published a negative article about our company culture on Medium. It's starting to get some traction on Twitter. What should we do?\n\nWorriedly,\nFounder",
+    "reply": "Okay, thanks for the immediate heads-up. First, do not engage publicly or post any response. We need to be thoughtful and strategic. We have a PR consultant we work with for these situations. I am connecting you with them now. We will help you craft a response and a go-forward plan."
+  },
+  {
+    "email": "Subject: Pitch: A new blockchain social network\n\nHi Outbox,\n\nWe are building the next Facebook, but on the blockchain. It's fully decentralized and censorship-resistant. We are raising $5M to build the protocol. Deck attached.",
+    "reply": "Thanks for your email. While the concept is ambitious, our current investment thesis does not include decentralized social networks. We wish you the best in finding the right partners for your vision."
+  },
+  {
+    "email": "Subject: Introduction to a potential customer?\n\nHi Partner,\n\nI see that Outbox.vc is an investor in Global Logistics Corp. We believe our supply chain optimization software could save them millions. Would you be willing to introduce us to their Head of Operations?",
+    "reply": "Thanks for reaching out. We're happy to facilitate introductions that are mutually beneficial. Can you please provide a short, forwardable blurb about your company and the specific value proposition for Global Logistics Corp? This makes it easier for us to pass along."
+  },
+  {
+    "email": "Subject: We're pivoting\n\nHi team,\n\nAfter months of low traction with our current product, we've decided to pivot. We're moving from a consumer app to a B2B API for sentiment analysis. We've already spoken to a few potential customers who are excited. We know this is a big change and want to discuss it with you.\n\nBest,\nPortfolio Founder",
+    "reply": "Thanks for the update and for your proactivity. Pivots are a natural part of the startup journey. We appreciate the conviction. Let's schedule a call for this week to walk through the new vision. Please book a time here: https://cal.com/outbox-vc/strategy-session"
+  },
+  {
+    "email": "Subject: A quick legal question\n\nHi,\n\nWe're about to sign a new office lease. Would your legal team be able to give it a quick once-over before we sign? It would be a huge help.\n\nThanks,\nFounder",
+    "reply": "Hi [Founder Name],\n\nWhile we can't provide formal legal advice, we can certainly have our legal counsel take an informal look and flag any non-standard terms. Please send it over. However, we strongly recommend you have your own corporate counsel review it thoroughly as well."
+  },
+  {
+    "email": "Subject: Internship opportunity\n\nDear Outbox.vc,\n\nI am a current MBA student at Stanford, and I'm seeking a summer internship in venture capital. I have experience in both tech and finance, and I'm a huge admirer of your investment strategy. Are you currently accepting applications for summer interns?",
+    "reply": "Thank you for your interest in Outbox.vc. We are currently finalizing our summer internship program. Please check our careers page in the coming weeks for an official posting and application instructions. We wish you the best in your search."
+  },
+  {
+    "email": "Subject: Looking for a co-founder\n\nHi, I'm a technical founder with a PhD in machine learning. I have a prototype for a new algorithm but need a business co-founder to help with strategy and sales. Do you know anyone who might be a good fit?",
+    "reply": "Finding the right co-founder is critical. While we don't run a formal matching service, we recommend attending local tech meetups, networking events, and using platforms like YC's Co-Founder Matching. Building relationships in the startup ecosystem is the best way to find a partner."
+  },
+  {
+    "email": "Subject: Your website is down\n\nFYI - tried to access your site outbox.vc and it seems to be down.",
+    "reply": "Thank you so much for letting us know! We're looking into it right now. We really appreciate the heads-up."
+  },
+  {
+    "email": "Subject: Partnership proposal\n\nDear Outbox.vc,\n\nWe are a leading cloud provider, and we would like to offer free credits and dedicated support to your portfolio companies. We believe this could be a valuable partnership. Who would be the best person to discuss this with?",
+    "reply": "Thank you for your proposal. This sounds like a potentially valuable offer for our portfolio. Please connect with our Head of Platform, [Name], at [email]. She manages our partnerships and perks program."
+  },
+  {
+    "email": "Subject: We got an acquisition offer!\n\nHi team,\n\nI have some crazy news. Google has approached us with an offer to acquire our company. It's an incredible offer, but we're conflicted as we still see a lot of potential for standalone growth. We need your advice urgently.\n\nBest,\nFounder",
+    "reply": "Wow, congratulations! This is a testament to the amazing work you've done. This is a high-class problem to have. Let's set up a board call for tomorrow to discuss the offer in detail. I'll send a separate calendar invite. Please forward all relevant documents ahead of the call."
+  },
+  {
+    "email": "Subject: Re: Your meeting with our team\n\nHi,\n\nIt's been two weeks since our last meeting. Just wanted to check in and see if there are any updates from your side.\n\nThanks,\nFounder",
+    "reply": "Hi [Founder Name],\n\nMy apologies for the delay. We've had some internal discussions and, unfortunately, we won't be moving forward at this time. We had some concerns about the total addressable market size. We really enjoyed our conversations and wish you the best."
+  },
+  {
+    "email": "Subject: Can we use your office space?\n\nHi,\n\nOur team is in town next week for a conference. Would it be possible for us to use a conference room at your office for a few hours to hold a team meeting?\n\nThanks,\nPortfolio Founder",
+    "reply": "Of course! We'd love to have you. Our large conference room is available on Tuesday afternoon. I'll book it for you from 1 PM to 4 PM. Just let me know if you need anything else."
+  },
+  {
+    "email": "Subject: A very unhappy customer\n\nHi,\n\nI'm an early customer of your portfolio company, ServiceApp. The product is full of bugs and their support team is unresponsive. As an investor, I thought you should know. This is not a good look.",
+    "reply": "Thank you for bringing this to our attention. We are very sorry to hear about your negative experience. We take feedback like this seriously. We will be speaking with the leadership team at ServiceApp immediately to understand the situation and help them address these issues."
+  },
+  {
+    "email": "Subject: Invitation to judge a hackathon\n\nHi [Partner Name],\n\nWe are organizing a university hackathon focused on sustainable tech. Given your expertise, we would be honored if you would be a judge for the final presentations. The event is on Saturday, November 15th.\n\nThanks,\nStudent Organizer",
+    "reply": "Hi [Organizer Name],\n\nThank you for the invitation. This sounds like a fantastic event. I'd be delighted to be a judge. Please send over a calendar invite and any judging criteria or other relevant details."
+  },
+  {
+    "email": "Subject: My SAFE is expiring\n\nHi team,\n\nHope you're well. The SAFE I signed with you two years ago is about to reach its maturity date, and we haven't raised a priced round yet. What are the next steps here?\n\nThanks,\nFounder",
+    "reply": "Hi [Founder Name],\n\nThanks for flagging this. Let's schedule a call to discuss your current traction and fundraising plans. You can book a time here: https://cal.com/outbox-vc/founder-checkin. We can then decide on the best path forward."
+  },
+  {
+    "email": "Subject: Cold outreach from a service provider\n\nHi Outbox,\n\nMy name is Chad, and I'm with a premier executive recruiting firm. We help top VCs place C-level executives in their portfolio companies. Do you have 15 minutes to learn how we can help you?",
+    "reply": "Thank you for your interest. We have an in-house talent team and are not seeking external recruiting partners at this time. We will keep your information on file should our needs change in the future."
+  },
+  {
+    "email": "Subject: We need to fire our co-founder\n\nHi,\n\nWe have a serious and confidential issue. My co-founder and I have reached a point where we can no longer work with our third co-founder. There are issues with performance and commitment. We need to part ways, but he owns a significant amount of equity. We need your guidance on how to handle this.",
+    "reply": "This is a very difficult situation, and you were right to contact us. It needs to be handled carefully and correctly. Let's set up an urgent, confidential call to discuss the specifics. In the meantime, do not take any action. We will help you navigate this."
+  },
+  {
+    "email": "Subject: Request for pro-rata rights\n\nHi team,\n\nAs you know, we are raising our Series A, and the round is being led by Sequoia. We would like to confirm that Outbox.vc will be exercising its full pro-rata rights in this round.\n\nBest,\nFounder",
+    "reply": "Hi [Founder Name],\n\nCongratulations on getting the round led by Sequoia! That's fantastic news. Yes, we can confirm that we will be exercising our full pro-rata rights. Please send over the final documents for our review."
+  },
+  {
+    "email": "Subject: A random idea\n\nWhat if you made an app that tells you what to eat? Like, it scans your fridge and just gives you a recipe. You should fund this.",
+    "reply": "That's an interesting idea! Several companies are working on similar challenges in the smart kitchen space. We encourage you to research the competitive landscape and think about what would make your solution unique. Best of luck!"
+  },
+  {
+    "email": "Subject: Update from a company you passed on\n\nHi David,\n\nI know you passed on our seed round last year, but I wanted to let you know that we just raised a $20M Series A from Andreessen Horowitz. Thought you might like to know. \n\nBest,\nFounder",
+    "reply": "Hi [Founder Name],\n\nThat is absolutely fantastic news. A huge congratulations to you and your team. We are thrilled for your success and knew you were onto something special. It's a great reminder that we can sometimes be wrong! We will be cheering you on from the sidelines."
+  },
+  {
+    "email": "Subject: Board Meeting Materials\n\nHi Board,\n\nPlease find attached the board deck for our upcoming meeting next Tuesday. It covers our Q2 performance, updated financial projections, and key strategic questions for discussion. Please review it ahead of time.\n\nThanks,\nPortfolio CEO",
+    "reply": "Thanks for sending this over. I've received the deck and will review it before the meeting. Looking forward to the discussion on Tuesday."
+  },
+  {
+    "email": "Subject: Our new product launch\n\nHi team,\n\nExciting news! We're finally launching our new product, 'Insights', next Wednesday. We've attached a draft of the press release and our launch plan. We'd love to get your feedback before we go live.\n\nBest,\nFounder",
+    "reply": "This is great! Congratulations on reaching this milestone. The launch plan looks solid. I've added a few minor suggestions to the press release draft. Let's connect for a quick call tomorrow to finalize things. Please grab a slot: https://cal.com/outbox-vc/launch-sync"
+  },
+  {
+    "email": "Subject: Help! Our cloud bill is out of control.\n\nHi,\n\nOur AWS bill was 3x higher than expected this month, and we're not sure why. This is going to seriously hurt our burn rate. Do you have any resources that can help us diagnose and optimize our cloud spend?",
+    "reply": "This is a common growing pain. Don't worry, we can help. We have a partnership with a cloud cost management platform that offers free audits to our portfolio companies. I'm connecting you with our contact there to get you set up."
+  },
+  {
+    "email": "Subject: Thank you for the introduction\n\nHi [Partner Name],\n\nThank you so much for introducing me to Maria Rodriguez. We had a fantastic conversation, and she is exactly the kind of person we're looking for to lead our engineering team. We're moving her to the next round of interviews. I really appreciate your help.\n\nBest,\nJohn",
+    "reply": "Hi John,\n\nI'm so glad to hear it was a good connection! Maria is a star. Keep me posted on how it progresses. Happy to help in any way I can."
+  },
+  {
+    "email": "Subject: We're thinking of expanding to Europe\n\nHi team,\n\nOur US growth is strong, and we're starting to get significant inbound interest from potential customers in the UK and Germany. We're considering an international expansion. What are your initial thoughts?",
+    "reply": "That's an exciting step. International expansion is complex and requires careful planning. Let's set up a meeting to discuss this. You can book a time with our expansion team here: https://cal.com/outbox-vc/expansion-strategy. We have a playbook and can connect you with founders who have already made the leap."
+  },
+  {
+    "email": "Subject: A complaint about your portfolio company\n\nTo whom it may concern,\n\nI am writing to file a formal complaint against your portfolio company, AdTech Inc. Their aggressive and misleading advertising practices are unethical. As their investor, you should be aware of their behavior.",
+    "reply": "Thank you for bringing this to our attention. We take allegations like this very seriously and will be investigating the matter with the company's leadership team. We are committed to ensuring our portfolio companies operate with the highest ethical standards."
+  },
+  {
+    "email": "Subject: Can I pitch you on the phone?\n\nHi, I don't have a deck, but I can explain my idea in a 5-minute phone call. Can I call you?",
+    "reply": "Thanks for your interest. In order to evaluate opportunities consistently, our process requires a pitch deck or executive summary to be submitted first. This allows us to share it with the relevant people on our team for review. We encourage you to put your ideas on paper and send them over."
+  },
+  {
+    "email": "Subject: We need to extend our runway\n\nHi team,\n\nGiven the current market conditions, our sales cycle has lengthened, and we now project that we only have 4 months of runway left, not 8. We need to discuss options for extending our runway, possibly through a bridge round.\n\nThanks,\nFounder",
+    "reply": "Thanks for being proactive about this. It's a tough market, and you're not alone in facing this. Let's schedule a call this week to go over your revised financial model and discuss all available options. Please book an urgent slot here: https://cal.com/outbox-vc/runway-planning. We'll figure out a plan."
+  },
+  {
+    "email": "Subject: Media training request\n\nHi,\n\nI've been invited to be on a podcast next month. It's a big opportunity for us, but I've never done an interview like this before and I'm nervous. Do you offer any kind of media training for founders?",
+    "reply": "That's great exposure! It's completely normal to be nervous. Yes, we do. We work with an excellent media coach who can run you through a session to prepare you. I'll connect you with her to get something scheduled."
+  },
+  {
+    "email": "Subject: Your investment in my competitor\n\nHi Outbox,\n\nI see you're an investor in RivalCorp. I'm the founder of a direct competitor, BetterCorp. Does this mean you won't even consider looking at our company?",
+    "reply": "Thanks for reaching out. You are correct that we are investors in RivalCorp. Due to our commitment to them, we have a conflict of interest and would not be able to consider an investment in a direct competitor. We wish you the best of luck as you build your business."
+  },
+  {
+    "email": "Subject: Considering a secondary sale\n\nHi team,\n\nI've been working on this startup for 7 years, and while the company is doing well, I have a lot of my personal net worth tied up in my equity. I'm considering selling a small portion of my shares in a secondary transaction to get some liquidity. What is the board's stance on this?",
+    "reply": "Thanks for opening up this conversation with us. We understand the desire for some personal liquidity after years of hard work. The board is generally open to considering small secondary sales for founders, provided it's structured correctly and doesn't disrupt the company's primary financing plans. Let's discuss the details on our next call."
+  },
+  {
+    "email": "Subject: Invitation to a dinner for founders\n\nHi [Founder Name],\n\nWe're hosting an intimate dinner for the B2B SaaS founders in our portfolio later this month. It's a chance to connect with your peers in a casual setting and share challenges and learnings. Please let us know if you can make it.\n\nBest,\nOutbox Community Team",
+    "reply": "Hi [Community Team Person],\n\nThanks for the invitation. I'd love to be there. It sounds like a great opportunity to connect with the other founders. Please count me in."
+  },
+  {
+    "email": "Subject: Our valuation seems too high\n\nHi,\n\nWe've received a term sheet from another VC that gives us a valuation that honestly feels too high. I'm worried about being able to grow into it and the pressure it will create. Is it crazy to consider taking a lower valuation from a different firm?",
+    "reply": "That's a very insightful and mature question. It's not crazy at all. A sky-high valuation can be a double-edged sword. Choosing the right partner is often more important than optimizing for the highest price. We're happy to have an honest conversation about the pros and cons and help you think through the decision, regardless of whether you choose to work with us."
+  },
+  {
+    "email": "Subject: Where do I send my pitch deck?\n\nHi, what's the best email to send my pitch deck to?",
+    "reply": "Thanks for your interest. You can submit your pitch deck and company information through the form on our website at outbox.vc/submit. This ensures it gets to the right person on our team for review."
+  },
+  {
+    "email": "Subject: Re: Your offer\n\nHi David,\n\nWe've reviewed the term sheet, and we've decided to go with another firm. It was a very difficult decision, as we were incredibly impressed with you and the Outbox team. The other firm was just a slightly better fit for our specific market. Thank you again for your time and belief in us.\n\nBest,\nJane",
+    "reply": "Hi Jane,\n\nThank you for letting us know. While we're disappointed we won't be working together on this round, we completely respect your decision. You have to choose the partner that's right for you. We remain huge fans of what you're building and will be cheering for you. Please don't hesitate to reach out if we can ever be helpful in the future."
+  },
+  {
+    "email": "Subject: We're running out of money\n\nHelp. We have 2 weeks of cash left. Our payroll is due and we can't make it. What do we do?",
+    "reply": "Okay, let's get on the phone immediately. Call my cell now. We need to understand the exact numbers and explore all possible emergency options. Do not communicate with the broader team about this until we have spoken."
+  },
+  {
+    "email": "Subject: Follow up from our call\n\nHi team,\n\nThanks for the call last week. You mentioned you'd have a decision by Friday. Any updates on your end?\n\nThanks,\nFounder",
+    "reply": "Hi [Founder Name],\n\nApologies for the delay. We needed to do a bit more research on the competitive landscape. We're meeting tomorrow to make a final decision and will have an update for you then. Thanks for your patience."
+  },
+  {
+    "email": "Subject: Can you introduce me to an angel investor?\n\nHi, I'm too early for VC funding. Can you introduce me to some angel investors you know who might be interested in my pre-seed round?",
+    "reply": "While we don't make direct introductions for companies that aren't in our pipeline, we can point you to some resources. We recommend checking out local angel groups like [Local Angel Group Name] and platforms like AngelList. Building your network in those communities is the best first step."
+  },
+  {
+    "email": "Subject: Our co-founder is leaving\n\nHi team,\n\nI'm writing to let you know that my co-founder, Mark, has decided to leave the company for personal reasons. It's an amicable split, and we've worked out a transition plan. I wanted to inform you before you hear it from someone else.\n\nBest,\nFounder",
+    "reply": "Thanks for letting us know promptly. We're sorry to hear that Mark is leaving but glad to hear it's an amicable separation. Let's schedule a call to discuss the transition plan and how we can support you through this change. We're fully behind you."
+  },
+  {
+    "email": "Subject: Feedback on our deck\n\nHi,\n\nWe're not raising yet, but we're starting to put our seed round deck together. Would you be willing to take a quick look and give us some high-level feedback on our story and structure?\n\nThanks,\nEarly-stage Founder",
+    "reply": "We're happy to take a quick look and provide some initial thoughts. We find that the most successful decks tell a clear story about the problem, solution, team, traction, and market. Feel free to send it over."
+  },
+  {
+    "email": "Subject: We want to buy back your shares\n\nHi Outbox,\n\nThe company has become profitable and self-sustaining, and we've decided not to pursue further venture funding. We would like to explore the possibility of buying back the shares held by our institutional investors. Is this something you would be open to discussing?",
+    "reply": "Congratulations on reaching profitability! That's a significant achievement. We are open to discussing a potential share buy-back. Let's set up a time to talk. Please find a slot on my calendar: https://cal.com/outbox-vc/partner-chat"
+  },
+  {
+    "email": "Subject: How do you handle follow-on funding?\n\nHi,\n\nWe're evaluating potential seed investors. What is Outbox.vc's general policy on participating in follow-on funding rounds for your portfolio companies?",
+    "reply": "That's a great question. We reserve a significant portion of our fund for follow-on investments in our best-performing companies. While not guaranteed, our intention is to support our companies throughout their lifecycle, and we have a strong track record of participating in subsequent rounds."
+  },
+  {
+    "email": "Subject: A question about your due diligence process\n\nHi,\n\nWe're about to start the due diligence process with your team. Could you give us an overview of what to expect and what materials we should prepare?",
+    "reply": "Of course. Our diligence process is designed to be thorough but efficient. It typically covers four main areas: product/tech, market/competition, team, and financials/legal. We'll send you a detailed checklist to help you prepare. Our goal is to make it as collaborative and transparent as possible."
+  },
+  {
+    "email": "Subject: We're being sued\n\nHi team,\n\nWe just received a notice that a competitor is suing us for patent infringement. We believe the claim is baseless, but this is a serious distraction. What do we do?",
+    "reply": "Okay, thanks for flagging this immediately. Do not respond to them or make any public statements. Forward the notice to us and your corporate counsel right away. We will work with you and your legal team to assess the claim and determine the best strategy. We've been through this before and will help you navigate it."
+  },
+  {
+    "email": "Subject: Can I get a job at one of your portfolio companies?\n\nHi, I'm a software engineer with 5 years of experience at Google. I'm looking to join an earlier-stage startup where I can have a bigger impact. Do you have a list of job openings at your portfolio companies?",
+    "reply": "Thanks for your interest in our portfolio. We maintain a public job board with many of the open roles at our companies here: outbox.vc/jobs. We encourage you to take a look and apply directly to any roles that seem like a good fit."
+  },
+  {
+    "email": "Subject: Invitation to our demo day\n\nHi Outbox.vc,\n\nWe are a startup accelerator, and we would like to invite you to our upcoming virtual Demo Day. Ten of our most promising startups will be presenting. We believe several are a great fit for your investment thesis. Please let us know if you can attend.",
+    "reply": "Thank you for the invitation. We would be happy to attend. Please send over the registration link and a list of the presenting companies if available. We look forward to seeing the pitches."
+  },
+  {
+    "email": "Subject: Our metrics are flat\n\nHi team,\n\nOur user growth has been flat for the past three months. We've tried a few things, but nothing seems to be moving the needle. We're feeling a bit stuck and could use a fresh perspective.\n\nThanks,\nFounder",
+    "reply": "Thanks for being transparent about this. Plateaus are normal. Let's set up a brainstorming session with our growth advisor. I've CC'd them, and you can book a session here: https://cal.com/outbox-growth/brainstorm. We'll get things moving again."
+  },
+  {
+    "email": "Subject: A request for a quote for our press release\n\nHi [Partner Name],\n\nWe're putting together a press release to announce our seed funding round. Would you be able to provide a quote for us to include? We've attached a draft of the release for context.\n\nThanks,\nFounder",
+    "reply": "Congratulations on getting the press release ready! I'd be happy to provide a quote. How about this: 'We are thrilled to partner with [Founder Name] and the [Company Name] team. They have a unique insight into a massive problem, and their early traction is a testament to their vision and execution. We believe they are poised to become the leader in their category.' Let me know if that works."
+  },
+  {
+    "email": "Subject: Can we get a term sheet extension?\n\nHi David,\n\nWe're still finalizing the last few investors in our syndicate and need a bit more time. Would it be possible to get a two-week extension on our signed term sheet with you?\n\nThanks,\nJane",
+    "reply": "Hi Jane,\n\nThanks for the update. A two-week extension is no problem. We'll send over a revised letter confirming the new expiry date. Keep us posted on your progress."
+  },
+  {
+    "email": "Subject: I have an idea, but I'm not a student\n\nHi, I saw you run a student venture program. I'm not a student, but I have a great idea. Can I still apply?",
+    "reply": "Thanks for your interest. Our student venture program is specifically designed for current university students. However, our main fund invests in founders from all backgrounds. We encourage you to submit your pitch through our main website at outbox.vc/submit."
+  },
+  {
+    "email": "Subject: How much equity should I give my first hire?\n\nHi team,\n\nI'm about to make my first hire, a senior engineer. I'm not sure what a standard equity grant is for a first employee at a pre-seed company. Do you have any benchmarks you can share?",
+    "reply": "That's a great question. It's a critical hire. For a first engineer, the standard range is typically between 0.5% and 2.0%, vesting over four years with a one-year cliff. The exact amount depends on their experience and role. We have some more detailed benchmarks we can share. Let's chat: https://cal.com/outbox-vc/founder-checkin"
+  },
+  {
+    "email": "Subject: A warm intro to [Founder Name]\n\nHi [Partner Name],\n\nMy name is [Name], and I'm a founder in the [Industry] space. I'm a big admirer of your portfolio company, [Company Name], and I was hoping you might be willing to make a warm introduction to its founder, [Founder Name]. I have a specific partnership idea I'd like to discuss with them.",
+    "reply": "Hi [Name],\n\nThanks for reaching out. Can you please provide a short, forwardable blurb that I can send to [Founder Name]? Please explain who you are and what you'd like to discuss. I'll pass it along, and if they are interested, they will reach out to you directly."
+  },
+  {
+    "email": "Subject: We're getting divorced\n\nHi team,\n\nThis is difficult to write, but my co-founder and I, who are also married, have decided to get a divorce. We are committed to continuing to run the company together, but we wanted to make you aware of the situation.\n\nBest,\nFounder",
+    "reply": "Thank you for trusting us with this personal news. We are very sorry to hear you're going through this. We appreciate your commitment to the company. Our primary concern is supporting you both. Let us know if there is anything at all we can do to help, personally or professionally."
+  },
+  {
+    "email": "Subject: Can you fund a non-profit?\n\nHi, we are a non-profit organization developing open-source software for climate change research. Do you make investments in non-profits?",
+    "reply": "Thank you for your important work. As a for-profit venture capital firm, our mandate is to invest in companies that can generate significant financial returns for our limited partners. Therefore, we are unable to invest in non-profit organizations. We recommend looking into foundations and grants that specifically support your mission."
+  },
+  {
+    "email": "Subject: A request for a bridge loan\n\nHi team,\n\nWe have a signed term sheet for our Series A, but the closing is still 6-8 weeks away. We're running low on cash and need a small bridge loan to cover payroll until the round closes. Is this something Outbox can provide?",
+    "reply": "Thanks for flagging this. This is a common situation. Yes, we can certainly provide a bridge loan to get you to the close. Please send over the details of your short-term cash needs, and we will get the paperwork started."
+  },
+  {
+    "email": "Subject: My other VC is being difficult\n\nHi,\n\nWe have an issue with one of our other seed investors. They are being unresponsive and holding up the closing of our Series A. Can you help?",
+    "reply": "I'm sorry to hear you're having trouble. Let me know who the investor is. There's a good chance I know someone at the firm. I can make a friendly call on your behalf to help figure out what the issue is and get things moving."
+  },
+  {
+    "email": "Subject: I'm feeling burned out\n\nHi [Partner Name],\n\nI need to be honest. I'm feeling completely burned out. I haven't taken a real vacation in three years, and it's starting to affect my health and my work. I'm worried about stepping away, but I know I need to.\n\nThanks,\nFounder",
+    "reply": "Thank you for telling me this. It takes courage to admit, and it's a completely valid feeling. Your health and well-being are the most important things. The company needs a healthy leader. Let's talk about how we can get you a real, disconnected vacation. Please book a confidential chat with me anytime: https://cal.com/outbox-vc/partner-confidential. We will support you."
+  },
+  {
+    "email": "Subject: A question about your diversity & inclusion policy\n\nHi,\n\nI'm a female founder, and I'm evaluating potential investors. What is Outbox.vc's commitment to diversity and inclusion, both within your firm and your portfolio?",
+    "reply": "Thank you for asking this important question. We believe that diverse teams build better companies. We are committed to fostering D&I both internally and across our portfolio. We can share our formal policy and the specific initiatives we have in place. We are always working to do better and welcome a deeper conversation about it."
+  },
+  {
+    "email": "Subject: We got into Y Combinator!\n\nHi team,\n\nSome exciting news! We've been accepted into the upcoming Y Combinator batch. We're thrilled about the opportunity. This will obviously affect our current fundraising plans, and we wanted to discuss the implications with you.\n\nBest,\nFounder",
+    "reply": "That's amazing news! A huge congratulations! Getting into YC is a fantastic achievement. Let's definitely connect this week to discuss your strategy. Grab a time that works for you: https://cal.com/outbox-vc/yc-prep. We're here to help."
+  },
+  {
+    "email": "Subject: Your thoughts on crypto?\n\nWhat are your thoughts on the current state of the crypto market? Are you still investing in the space?",
+    "reply": "Thanks for the question. We see blockchain as a fundamental technological shift, but the market is certainly volatile. We are still actively investing, but we are highly selective. We focus on companies building real infrastructure and utility, rather than speculative projects. We believe the current market is a great time to build enduring companies."
+  },
+  {
+    "email": "Subject: A student looking for advice\n\nHi, I'm a college student interested in a career in venture capital. Do you have any advice on how to break into the industry?",
+    "reply": "It's great that you're thinking about this early. The best way to break into VC is to become an expert in something first. Go work at a high-growth startup, become a product manager, or start your own company. Deep operational experience is what we look for. Reading a lot and building a network in the tech community are also key."
+  },
+  {
+    "email": "Subject: Re: Your Term Sheet - We're signing!\n\nHi David,\n\nAfter reviewing everything and speaking with our team, I'm thrilled to say that we've signed the term sheet. We are so excited to partner with Outbox.vc and build a category-defining company together. The signed copy is attached.\n\nBest,\nJane",
+    "reply": "Hi Jane,\n\nThis is the best email I'll get all week! We are officially partners. The entire Outbox team is incredibly excited to be on this journey with you. Welcome to the portfolio! Our legal team will be in touch shortly to kick off the closing process."
+  }
+]

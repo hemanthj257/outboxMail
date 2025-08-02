@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head><title>Email Feed</title></head>
+<body>
+  <h2>📬 Your Emails</h2>
+  <pre id="emails"></pre>
+
+  <script>
+    const emailList = document.getElementById('emails');
+
+    // Step 1: Call /api/mails
+    fetch('/api/mails', { credentials: 'include' })  // ensure auth
+      .then(res => res.json())
+      .then(data => {
+        data.emails.forEach(email => {
+          emailList.textContent += `[OLD] ${email.subject}\n`;
+        });
+      });
+
+    // Step 2: Connect WebSocket
+    const ws = new WebSocket("ws://localhost:8080");
+
+    ws.onmessage = (event) => {
+      const email = JSON.parse(event.data);
+      emailList.textContent += `[NEW] ${email.subject}\n`;
+    };
+  </script>
+</body>
+</html>
