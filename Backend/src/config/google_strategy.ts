@@ -45,7 +45,7 @@ GP.serializeUser( (user: any, done) => {
 })
 
 GP.deserializeUser( async(email: string, done) => {
-    const user = {email : email}
+    const user = {id: email, email : email}
     done(null, user)
 })
 

@@ -39,7 +39,32 @@ export default function Dashboard() {
   const [selectedAccount, setSelectedAccount] = useState<string>("all");
   const [selectedLabel, setSelectedLabel] = useState<string>("all");
   const [page, setPage] = useState(1);
+  const [suggestion, setSuggestion] = useState('')
+  const [isSuggesting, setIsSuggesting] = useState(false)
   const limit = 10;
+
+  const handleSuggestReply = async (emailId : string) => {
+    setIsSuggesting(true)
+    setSuggestion('')
+
+    try{
+      const response = await fetch(`/api/email/${emailId}/suggest-reply`, {
+        method : 'POST',
+        credentials : 'include'
+      })
+
+      if(!response.ok){
+        throw new Error('failed to fetch suggestion')
+      }
+      const data = await response.json()
+      setSuggestion(data.suggestion)
+    } catch(err) {
+      console.error(err)
+      setSuggestion('sorry, an error occured while generating a suggestion')
+    } finally {
+      setIsSuggesting(false)
+    }
+  }
 
   useEffect(() => {
     fetch("/api/accounts/status", { credentials: "include" })
@@ -162,23 +187,38 @@ export default function Dashboard() {
                 </CardContent>
               </Card>
             </DialogTrigger>
-            <DialogContent>
-              <div className="space-y-2 max-h-[80vh] overflow-auto">
-                <h2 className="text-xl font-bold">{email.subject}</h2>
-                <p>
-                  <strong>From:</strong> {email.from_address}
-                </p>
-                <p>
-                  <strong>Account:</strong> {email.account}
-                </p>
-                {email.body_html ? (
-                  <div
-                    className="prose max-w-full border rounded p-4 bg-white"
-                    dangerouslySetInnerHTML={{ __html: email.body_html }}
-                  />
-                ) : (
-                  <p className="whitespace-pre-wrap">{email.body_text}</p>
-                )}
+            <DialogContent className="max-w-4xl"> {/* Make dialog wider */}
+              <div className="space-y-4 max-h-[80vh] overflow-auto">
+                <h2 className="text-xl font-bold">{selectedEmail?.subject}</h2>
+                <p><strong>From:</strong> {selectedEmail?.from_address}</p>
+                <p><strong>Account:</strong> {selectedEmail?.account}</p>
+                
+                {/* Original Email Body */}
+                <div
+                  className="prose max-w-full border rounded p-4 bg-white"
+                  dangerouslySetInnerHTML={{ __html: selectedEmail?.body_html || '' }}
+                />
+
+                {/* RAG Suggestion Section */}
+                <div className="pt-4">
+                  <Button 
+                    onClick={() => selectedEmail && handleSuggestReply(selectedEmail.id)}
+                    disabled={isSuggesting}
+                  >
+                    {isSuggesting ? 'Thinking...' : '✨ Suggest Reply'}
+                  </Button>
+
+                  {suggestion && (
+                    <div className="mt-4 p-4 border rounded bg-gray-50">
+                      <h3 className="font-semibold mb-2">Suggested Reply:</h3>
+                      <textarea
+                        readOnly
+                        className="w-full h-40 p-2 border rounded bg-white"
+                        value={suggestion}
+                      />
+                    </div>
+                  )}
+                </div>
               </div>
             </DialogContent>
           </Dialog>

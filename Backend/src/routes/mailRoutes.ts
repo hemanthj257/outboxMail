@@ -6,6 +6,7 @@ import { readAccounts } from '../utils/tokenStorage';
 import { removeAccount } from '../utils/tokenStorage';
 import { indexEmailToES } from '../services/elasticSearch/elastic.indexer';
 import { esClient } from '../services/elasticSearch/elastic.client';
+import { suggestReply } from '../RAG/ollama/ollama.suggestReply';
 
 const mailRouter = Router();
 
@@ -261,6 +262,37 @@ mailRouter.delete('/remove', checkAuth, async (req: Request, res: Response) => {
             message : 'failed to remove account'
         })
     }
+})
+
+mailRouter.post('/email/:emailId/suggest-reply', checkAuth, async( req: Request, res: Response) => {
+  try{
+    const emailId = req.params.emailId
+    
+    const emailDoc = await esClient.get({
+      index : 'emails',
+      id : emailId
+    })
+
+    if(!emailDoc._source){
+      return res.status(400).json({ message : 'Email not found'})
+    }
+
+    const emailBody = (emailDoc._source as any).body_text
+    if(!emailBody){
+      return res.status(400).json({ message : 'email has no body content'})
+    }
+
+    console.log(`generating reply for email id ${emailId}`)
+
+    const suggestion = await suggestReply(emailBody) 
+    res.json({suggestion})
+  
+  } catch(err) {
+    console.error('Error in /suggest-reply', err)
+    res.status(500).json({
+      error : 'failed to generate suggestion'
+    })
+  }
 })
 
 export default mailRouter;
