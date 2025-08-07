@@ -1,0 +1,97 @@
+version: '3.8'
+
+services:
+  # The Ollama service for running LLMs
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    networks:
+      - rag_network
+
+  # The Elasticsearch service for vector storage
+  elasticsearch:
+    image: elasticsearch:8.11.0
+    container_name: elasticsearch
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+    ports:
+      - "9200:9200"
+    volumes:
+      - es_data:/usr/share/elasticsearch/data
+    networks:
+      - rag_network
+    # ADDED: Healthcheck to ensure Elasticsearch is ready before the backend starts
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:9200/_cluster/health?wait_for_status=yellow&timeout=5s"]
+      interval: 10s
+      timeout: 10s
+      retries: 5
+
+  # The MongoDB service for authentication data
+  mongo:
+    image: mongo:latest
+    container_name: mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    networks:
+      - rag_network
+    # ADDED: Healthcheck to ensure MongoDB is ready before the backend starts
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Your Node.js Backend service
+  backend:
+    build:
+      context: ./Backend
+      dockerfile: Dockerfile
+    container_name: backend
+    ports:
+      - "3000:3000"
+      - "8080:8080"
+    env_file:
+      - ./Backend/.env
+    # UPDATED: depends_on now waits for services to be healthy
+    depends_on:
+      elasticsearch:
+        condition: service_healthy
+      mongo:
+        condition: service_healthy
+      ollama:
+        # Ollama doesn't have a simple healthcheck, so we just wait for it to start
+        condition: service_started
+    networks:
+      - rag_network
+
+  # Your React Frontend service
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - rag_network
+
+# Define a shared network for all containers to communicate
+networks:
+  rag_network:
+    driver: bridge
+
+# Define volumes to persist data even if containers are removed
+volumes:
+  ollama_data:
+  es_data:
+  mongo_data:
